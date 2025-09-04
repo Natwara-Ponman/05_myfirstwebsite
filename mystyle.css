@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai+Looped:wght@100;200;300;400;500;600;700&display=swap');
+
+body {
+    background-color: #f6ece3;
+    font-family: "IBM Plex Sans Thai Looped", sans-serif;
+}
+.heading {
+    padding: 2px;
+    text-align: center;
+    font-family: swap;
+    font-family: "IBM Plex Sans Thai Looped", sans-serif;
+    margin: auto;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 30px 10px;
+    background-color: #a75f37;
+    box-shadow: 4px 3px 6px 4px;
+    border-radius: 20px;
+    
+}
+.description {
+    font-size: 18px;
+    margin: 20px 80px;
+
+}
